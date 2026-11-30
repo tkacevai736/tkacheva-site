@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ткачева Ирина Анатольевна — Учитель начальных классов | МБОУ «Астыровская СОШ»</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #4A90D9;
+            --primary-dark: #3A7BC8;
+            --accent: #FFB347;
+            --accent-dark: #FF9F1C;
+            --green: #27AE60;
+            --bg: #F8FAFE;
+            --text: #2C3E50;
+            --text-light: #6B7B8D;
+            --white: #FFFFFF;
+            --shadow: 0 4px 20px rgba(74, 144, 217, 0.12);
+            --shadow-hover: 0 8px 30px rgba(74, 144, 217, 0.2);
+            --radius: 16px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Nunito', sans-serif;
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 20px;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-name {
+            font-family: 'Nunito', sans-serif;
+            font-weight: 800;
+            font-size: 16px;
+            color: var(--text);
+            line-height: 1.2;
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 4px;
+        }
+
+        nav a {
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--text-light);
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+            background: rgba(74, 144, 217, 0.08);
+        }
+
+        .burger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+            background: none;
+            border: none;
+        }
+
+        .burger span {
+            width: 26px;
+            height: 3px;
+            background: var(--text);
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .burger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .burger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .burger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 140px 0 80px;
+            background: linear-gradient(160deg, #EBF3FE 0%, #F8FAFE 50%, #FFF8EE 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 179, 71, 0.15), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -150px;
+            left: -100px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(74, 144, 217, 0.1), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(74, 144, 217, 0.1);
+            color: var(--primary);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin-bottom: 20px;
+            color: var(--text);
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero-school {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-desc {
+            font-size: 17px;
+            color: var(--text-light);
+            max-width: 520px;
+            margin-bottom: 32px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-family: 'Nunito', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 4px 15px rgba(74, 144, 217, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(74, 144, 217, 0.45);
+        }
+
+        .btn-outline {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero-avatar {
+            flex-shrink: 0;
+            width: 320px;
+            height: 320px;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            background: linear-gradient(135deg, var(--primary), #6BA8E8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-hover);
+            animation: morph 8s ease-in-out infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-avatar::after {
+            content: '👩‍🏫';
+            font-size: 120px;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-family: 'Nunito', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            color: var(--accent-dark);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-header h2 {
+            font-size: clamp(26px, 4vw, 38px);
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            font-size: 16px;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        /* ===== ABOUT ===== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .about-card::before {
+            content: '❝';
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 60px;
+            color: rgba(74, 144, 217, 0.15);
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .about-card p {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .about-info {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            background: white;
+            border-radius: var(--radius);
+            padding: 20px 24px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .info-item:hover {
+            transform: translateX(6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+            background: rgba(74, 144, 217, 0.1);
+        }
+
+        .info-icon.accent {
+            background: rgba(255, 179, 71, 0.15);
+        }
+
+        .info-text h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .info-text p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* ===== METHODICAL (TABS) ===== */
+        .methodical {
+            background: white;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 40px;
+        }
+
+        .tab-btn {
+            padding: 12px 22px;
+            border-radius: 50px;
+            background: var(--bg);
+            color: var(--text-light);
+            font-family: 'Nunito', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn:hover {
+            color: var(--primary);
+            border-color: rgba(74, 144, 217, 0.3);
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            box-shadow: 0 4px 15px rgba(74, 144, 217, 0.35);
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+            animation: fadeUp 0.4s ease;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        .material-card {
+            background: var(--bg);
+            border-radius: var(--radius);
+            padding: 28px;
+            transition: all 0.35s ease;
+            border: 2px solid transparent;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .material-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(74, 144, 217, 0.2);
+        }
+
+        .material-top {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .material-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, rgba(74, 144, 217, 0.15), rgba(255, 179, 71, 0.15));
+        }
+
+        .material-class {
+            font-family: 'Nunito', sans-serif;
+            font-weight: 800;
+            font-size: 13px;
+            color: var(--primary);
+            background: rgba(74, 144, 217, 0.1);
+            padding: 3px 10px;
+            border-radius: 50px;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        .material-card h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            line-height: 1.35;
+        }
+
+        .material-card p {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 18px;
+            flex-grow: 1;
+        }
+
+        .material-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(74, 144, 217, 0.12);
+        }
+
+        .material-format {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .material-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: 'Nunito', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 8px;
+            background: rgba(74, 144, 217, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .material-link:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* ===== ACHIEVEMENTS ===== */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .achievement-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .achievement-number {
+            font-family: 'Nunito', sans-serif;
+            font-size: 42px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+
+        .achievement-card h4 {
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .achievement-card p {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* ===== GALLERY ===== */
+        .gallery {
+            background: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            aspect-ratio: 4/3;
+            border-radius: var(--radius);
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            background: linear-gradient(135deg, #EBF3FE, #FFF8EE);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            transition: all 0.35s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .gallery-item .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 16px 20px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            transform: translateY(100%);
+            transition: transform 0.35s ease;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .gallery-item:hover .caption {
+            transform: translateY(0);
+        }
+
+        /* ===== CONTACTS ===== */
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .contact-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-card h3 {
+            font-size: 22px;
+            margin-bottom: 24px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-item .ci-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(74, 144, 217, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .contact-item .ci-text {
+            font-size: 15px;
+            color: var(--text-light);
+            line-height: 1.4;
+        }
+
+        .contact-item .ci-text strong {
+            display: block;
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 2px;
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form h3 {
+            font-size: 22px;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--text);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #E8EDF3;
+            border-radius: 10px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14px;
+            color: var(--text);
+            transition: border-color 0.3s ease;
+            background: var(--bg);
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary);
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--text);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer .footer-brand {
+            font-family: 'Nunito', sans-serif;
+            font-weight: 800;
+            font-size: 18px;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        footer .heart {
+            color: var(--accent);
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 900px) {
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-desc {
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-avatar {
+                width: 240px;
+                height: 240px;
+            }
+
+            .hero-avatar::after {
+                font-size: 90px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .contacts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 76px;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: 16px 20px 24px;
+                gap: 4px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                transform: translateY(-120%);
+                transition: transform 0.35s ease;
+                z-index: 999;
+            }
+
+            nav ul.open {
+                transform: translateY(0);
+            }
+
+            nav a {
+                display: block;
+                padding: 12px 16px;
+                font-size: 15px;
+            }
+
+            .burger {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 120px 0 60px;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .about-card,
+            .contact-card,
+            .contact-form {
+                padding: 28px 22px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero-buttons .btn {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .tab-btn {
+                padding: 10px 16px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon">📚</div>
+                <div class="logo-text">
+                    <span class="logo-name">Ткачева И.А.</span>
+                    <span class="logo-sub">МБОУ «Астыровская СОШ»</span>
+                </div>
+            </a>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#methodical">Методическая копилка</a></li>
+                    <li><a href="#achievements">Достижения</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text fade-in">
+                    <span class="hero-badge">✨ Добро пожаловать!</span>
+                    <h1>Ткачева <span>Ирина</span> Анатольевна</h1>
+                    <div class="hero-school">🏫 МБОУ «Астыровская СОШ»</div>
+                    <p class="hero-desc">
+                        Учитель начальных классов. Помогаю детям открывать мир знаний с радостью и интересом. 
+                        Верю, что каждый ребёнок — это уникальная звёздочка, которой нужно помочь засиять.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#methodical" class="btn btn-primary">Методическая копилка →</a>
+                        <a href="#contacts" class="btn btn-outline">Связаться</a>
+                    </div>
+                </div>
+                <div class="hero-avatar fade-in"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Обо мне</span>
+                <h2>Знакомьтесь — ваш учитель</h2>
+                <p>Немного о моём пути в профессии и педагогических принципах</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card fade-in">
+                    <p>
+                        Здравствуйте! Меня зовут Ткачева Ирина Анатольевна. Я учитель начальных классов 
+                        МБОУ «Астыровская СОШ». За годы работы я помогла не одному десятку детей 
+                        сделать первые шаги в мире знаний.
+                    </p>
+                    <p>
+                        В своей работе я сочетаю классические методики с современными технологиями, 
+                        делая каждый урок ярким и запоминающимся. Мои ученики не просто получают знания — 
+                        они учатся думать, исследовать и творить.
+                    </p>
+                    <p>
+                        Главное в моей профессии — любовь к детям и вера в каждого из них. 
+                        Я создаю на уроках атмосферу доверия и поддержки, где каждый ребёнок 
+                        чувствует себя успешным.
+                    </p>
+                </div>
+                <div class="about-info">
+                    <div class="info-item fade-in">
+                        <div class="info-icon">🎓</div>
+                        <div class="info-text">
+                            <h4>Образование</h4>
+                            <p>Высшее педагогическое — факультет начального образования</p>
+                        </div>
+                    </div>
+                    <div class="info-item fade-in">
+                        <div class="info-icon accent">🏫</div>
+                        <div class="info-text">
+                            <h4>Место работы</h4>
+                            <p>МБОУ «Астыровская средняя общеобразовательная школа»</p>
+                        </div>
+                    </div>
+                    <div class="info-item fade-in">
+                        <div class="info-icon">🏆</div>
+                        <div class="info-text">
+                            <h4>Квалификация</h4>
+                            <p>Высшая квалификационная категория</p>
+                        </div>
+                    </div>
+                    <div class="info-item fade-in">
+                        <div class="info-icon accent">💡</div>
+                        <div class="info-text">
+                            <h4>Педагогическое кредо</h4>
+                            <p>«Каждый ребёнок талантлив. Надо только помочь ему раскрыться»</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METHODICAL -->
+    <section id="methodical" class="methodical">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Методическая копилка</span>
+                <h2>Материалы и разработки</h2>
+                <p>Конспекты уроков, памятки для учеников и родителей, внеурочные мероприятия — всё, что поможет коллегам и семьям моих учеников</p>
+            </div>
+
+            <div class="tabs fade-in">
+                <button class="tab-btn active" data-tab="lessons">📖 Уроки и конспекты</button>
+                <button class="tab-btn" data-tab="pupils">🎒 Памятки ученикам</button>
+                <button class="tab-btn" data-tab="parents">👨‍👩‍👧 Памятки родителям</button>
+                <button class="tab-btn" data-tab="activities">🎭 Внеурочная работа</button>
+                <button class="tab-btn" data-tab="didactic">🧩 Дидактика</button>
+            </div>
+
+            <!-- Уроки и конспекты -->
+            <div class="tab-panel active" id="lessons">
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📝</div>
+                            <span class="material-class">2 класс</span>
+                        </div>
+                        <h3>Конспект урока русского языка «Правописание безударных гласных»</h3>
+                        <p>Урок-путешествие с игровыми заданиями, карточками и проверочной работой. Формирование навыка подбора проверочных слов.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 6 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🔢</div>
+                            <span class="material-class">2 класс</span>
+                        </div>
+                        <h3>Технологическая карта урока математики «Сложение в пределах 100»</h3>
+                        <p>Урок с элементами проблемного обучения. Работа в парах, дифференцированные задания, рефлексия по ФГОС.</p>
+                        <div class="material-footer">
+                            <span class="material-format">DOCX</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📚</div>
+                            <span class="material-class">1 класс</span>
+                        </div>
+                        <h3>Урок литературного чтения по сказке «Колобок»</h3>
+                        <p>Знакомство с русской народной сказкой, развитие речи, инсценировка фрагмента, работа с иллюстрациями.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 4 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🌍</div>
+                            <span class="material-class">1 класс</span>
+                        </div>
+                        <h3>Открытый урок окружающего мира «Времена года. Осень»</h3>
+                        <p>Наблюдения за природой, сезонные изменения, экскурсия по пришкольному участку, творческое задание.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 5 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🔤</div>
+                            <span class="material-class">3 класс</span>
+                        </div>
+                        <h3>Разработка «Фонетический разбор слова. Алгоритм и тренировка»</h3>
+                        <p>Пошаговый алгоритм разбора, тренировочные упражнения, карточки для самостоятельной работы.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 8 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">✏️</div>
+                            <span class="material-class">1 класс</span>
+                        </div>
+                        <h3>Урок письма «Письмо строчной буквы А»</h3>
+                        <p>Работа в прописях, подготовка руки к письму, развитие мелкой моторики, игровые упражнения.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 3 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Памятки ученикам -->
+            <div class="tab-panel" id="pupils">
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📌</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Как правильно списывать текст»</h3>
+                        <p>Пошаговый алгоритм: прочитай, запомни, запиши по памяти, проверь. Идеально для уроков русского языка.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 1 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🧮</div>
+                            <span class="material-class">2–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Как решать задачи»</h3>
+                        <p>Схема работы над задачей: краткая запись, поиск решения, проверка, ответ. С примерами для каждого шага.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 1 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📖</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Как подготовить пересказ»</h3>
+                        <p>Алгоритм подготовки пересказа, работа с планом, советы по выразительному чтению.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 1 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🔤</div>
+                            <span class="material-class">2–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Части речи в таблицах»</h3>
+                        <p>Наглядная таблица с вопросами, обозначениями и примерами всех изучаемых частей речи.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 2 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">✅</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Самопроверка письменной работы»</h3>
+                        <p>Что проверить в тетради, как найти ошибки самостоятельно, чек-лист по каждому предмету.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 1 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📝</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Как вести читательский дневник»</h3>
+                        <p>Структура дневника, что записывать, как оформлять. С красивыми шаблонами для заполнения.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 2 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Памятки родителям -->
+            <div class="tab-panel" id="parents">
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🤗</div>
+                            <span class="material-class">1 класс</span>
+                        </div>
+                        <h3>Памятка «Адаптация первоклассника»</h3>
+                        <p>Как помочь ребёнку привыкнуть к школе, режим дня, признаки дезадаптации и способы их преодоления.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 3 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📝</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Как помочь с домашним заданием»</h3>
+                        <p>Советы родителям: сколько времени отводить, нужна ли помощь, как проверять. Без стресса и слёз.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 2 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">⏰</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Режим дня младшего школьника»</h3>
+                        <p>Рекомендации по организации режима, сна, питания и отдыха. Примерный расписание с портфелем.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 1 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📚</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Что читать летом»</h3>
+                        <p>Список литературы по классам, как заинтересовать ребёнка чтением, что делать, если он не хочет читать.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 4 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">💬</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Если ребёнок не хочет учиться»</h3>
+                        <p>Причины отсутствия мотивации, способы поддержки, как разговаривать со школьником без криков.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 2 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🛡️</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Памятка «Безопасность в интернете»</h3>
+                        <p>Правила безопасного поведения в сети, родительский контроль, как говорить с ребёнком о гаджетах.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 2 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Внеурочная работа -->
+            <div class="tab-panel" id="activities">
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🎉</div>
+                            <span class="material-class">1 класс</span>
+                        </div>
+                        <h3>Сценарий праздника «Прощание с Азбукой»</h3>
+                        <p>Полный сценарий с играми, стихами, песнями и награждением. Роли для детей, оформление зала.</p>
+                        <div class="material-footer">
+                            <span class="material-format">DOCX</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🧮</div>
+                            <span class="material-class">2–4 кл.</span>
+                        </div>
+                        <h3>Программа кружка «Занимательная математика»</h3>
+                        <p>34 занятия, тематическое планирование, игры, головоломки, олимпиадные задачи для младших классов.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 12 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">👨‍👩‍👧</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Классный час «Моя семья — моё богатство»</h3>
+                        <p>Конспект с презентацией, беседа о семейных традициях, творческое задание «Семейное древо».</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF + PPTX</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🌿</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Экскурсия «Осенние изменения в природе»</h3>
+                        <p>Маршрутный лист, задания для наблюдений, техника безопасности, сбор природного материала.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 4 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🏡</div>
+                            <span class="material-class">2–4 кл.</span>
+                        </div>
+                        <h3>Проект «Моя малая родина — Астыровка»</h3>
+                        <p>Исследовательский проект о родном селе: история, природа, знаменитые земляки. С этапами и критериями.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 6 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🎭</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Сценарий «Новогодний утренник»</h3>
+                        <p>Волшебная сказка с играми, хороводами, стихами и конкурсами. Готов к постановке в классе.</p>
+                        <div class="material-footer">
+                            <span class="material-format">DOCX</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Дидактика -->
+            <div class="tab-panel" id="didactic">
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🃏</div>
+                            <span class="material-class">1–2 кл.</span>
+                        </div>
+                        <h3>Карточки по математике «Счёт в пределах 10»</h3>
+                        <p>Разрезные карточки с заданиями для индивидуальной и парной работы. 24 варианта.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 6 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">✍️</div>
+                            <span class="material-class">1 класс</span>
+                        </div>
+                        <h3>Тренажёр по чистописанию «Пиши красиво»</h3>
+                        <p>Прописи с элементами букв, соединениями, узорами для отработки каллиграфии.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 16 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🎲</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Сборник дидактических игр на уроках</h3>
+                        <p>20 игр для разных предметов: «Найди пару», «Верно-неверно», «Собери слово» и другие.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 10 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🖥️</div>
+                            <span class="material-class">2–4 кл.</span>
+                        </div>
+                        <h3>Интерактивные тренажёры (LearningApps)</h3>
+                        <p>Подборка готовых интерактивных заданий по математике и русскому языку с QR-кодами.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF + ссылки</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">🗂️</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Словарные слова в картинках</h3>
+                        <p>Наглядные карточки для запоминания словарных слов с иллюстрациями и ассоциациями.</p>
+                        <div class="material-footer">
+                            <span class="material-format">PDF, 12 стр.</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+
+                    <div class="material-card">
+                        <div class="material-top">
+                            <div class="material-icon">📊</div>
+                            <span class="material-class">1–4 кл.</span>
+                        </div>
+                        <h3>Листы достижений и портфолио ученика</h3>
+                        <p>Шаблоны для ведения портфолио, листы самооценки, диагностические карты.</p>
+                        <div class="material-footer">
+                            <span class="material-format">DOCX</span>
+                            <a href="#" class="material-link" onclick="alert('Демонстрационный режим. Файл будет доступен после загрузки на сервер.'); return false;">Скачать ⬇</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Достижения</span>
+                <h2>Результаты и победы</h2>
+                <p>Достижения моих учеников и профессиональные успехи</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-number">15+</div>
+                    <h4>Лет педагогического стажа</h4>
+                    <p>Работа в МБОУ «Астыровская СОШ»</p>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-number">50+</div>
+                    <h4>Победителей олимпиад</h4>
+                    <p>Муниципальные и региональные олимпиады</p>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-number">30+</div>
+                    <h4>Методических публикаций</h4>
+                    <p>Разработки уроков и статей в педагогических изданиях</p>
+                </div>
+                <div class="achievement-card fade-in">
+                    <div class="achievement-number">100%</div>
+                    <h4>Успеваемость учеников</h4>
+                    <p>Стабильно высокие результаты обучения</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Галерея</span>
+                <h2>Наша школьная жизнь</h2>
+                <p>Яркие моменты уроков, праздников и внеклассных мероприятий МБОУ «Астыровская СОШ»</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    🎒
+                    <span class="caption">Первый день в школе</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    🎭
+                    <span class="caption">Праздник «Прощание с Азбукой»</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    🌿
+                    <span class="caption">Экскурсия в осенний лес</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    🏆
+                    <span class="caption">Награждение победителей олимпиад</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    🎨
+                    <span class="caption">Творческая мастерская к 8 Марта</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    📚
+                    <span class="caption">Библиотечный урок в сельской библиотеке</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Контакты</span>
+                <h2>Свяжитесь со мной</h2>
+                <p>Буду рада ответить на ваши вопросы и обсудить сотрудничество</p>
+            </div>
+            <div class="contacts-grid">
+                <div class="contact-card fade-in">
+                    <h3>Контактная информация</h3>
+                    <div class="contact-item">
+                        <div class="ci-icon">🏫</div>
+                        <div class="ci-text">
+                            <strong>Место работы</strong>
+                            МБОУ «Астыровская средняя общеобразовательная школа»
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">📧</div>
+                        <div class="ci-text">
+                            <strong>Электронная почта</strong>
+                            irina.tkacheva@asturovka-school.ru
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">📞</div>
+                        <div class="ci-text">
+                            <strong>Телефон школы</strong>
+                            +7 (3812) 00-00-00
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">📍</div>
+                        <div class="ci-text">
+                            <strong>Адрес</strong>
+                            с. Астыровка, ул. Школьная, д. 1
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">🕐</div>
+                        <div class="ci-text">
+                            <strong>Часы консультаций</strong>
+                            Вторник, четверг: 14:00 – 16:00
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form fade-in">
+                    <h3>Напишите мне</h3>
+                    <form id="feedback-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" placeholder="Как к вам обращаться?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Электронная почта</label>
+                            <input type="email" id="email" placeholder="email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" placeholder="Ваш вопрос или предложение..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+                            Отправить сообщение ✉️
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-brand">Ткачева Ирина Анатольевна</div>
+            <p>Учитель начальных классов · МБОУ «Астыровская СОШ»</p>
+            <p style="margin-top: 6px;">Сделано с <span class="heart">♥</span> для учеников и коллег</p>
+            <p style="margin-top: 8px; font-size: 12px; opacity: 0.5;">© 2026. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Бургер-меню
+        const burger = document.getElementById('burger');
+        const navMenu = document.getElementById('nav-menu');
+
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            navMenu.classList.toggle('open');
+        });
+
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                navMenu.classList.remove('open');
+            });
+        });
+
+        // Табы в методической копилке
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabPanels = document.querySelectorAll('.tab-panel');
+
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.dataset.tab;
+                tabButtons.forEach(b => b.classList.remove('active'));
+                tabPanels.forEach(p => p.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(target).classList.add('active');
+            });
+        });
+
+        // Появление при скролле
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Форма
+        document.getElementById('feedback-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const original = btn.innerHTML;
+            btn.innerHTML = '✅ Отправлено!';
+            btn.style.background = '#27AE60';
+            setTimeout(() => {
+                btn.innerHTML = original;
+                btn.style.background = '';
+                this.reset();
+            }, 2500);
+        });
+
+        // Тень хедера
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            header.style.boxShadow = window.scrollY > 20
+                ? '0 4px 30px rgba(0,0,0,0.1)'
+                : '0 2px 20px rgba(0,0,0,0.06)';
+        });
+    </script>
+</body>
+</html>
